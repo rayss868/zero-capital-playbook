@@ -1,0 +1,6 @@
+Sell a missed-call recovery page to local plumbers/HVAC, $250 one-time, paid on completion. 2 clients = $500 in 72h, $0 upfront.
+1. Build (2h, AI coding assistant): one HTML page on free Cloudflare Pages hosting. Hero: "We missed your call." Booking form captures name, phone, job; a free webhook texts the owner each missed lead in under a minute. No ads, no audience.
+2. Targets (1h): Google Maps "plumber [city]", 10 shops with voicemail-only after hours; grab email + Instagram handle.
+3. Outreach, send all 10, exact text: "Hi [name], after-hours callers to [Business] hit voicemail and the first plumber they reach books the job. I build a page that texts you each missed caller's number and a 60-second booking link within a minute. One-time $250, paid only after it's live. Want it in 24h?" Email + IG DM; expect 1-2 yes.
+4. Close (48-66h): tailor page ~2h, send Stripe Payment Link $250 on completion, ship live link same day. Repeat for client 2.
+$0 + 2 x $250 = $500 inside 72h.
